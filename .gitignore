@@ -1,0 +1,10 @@
+.DS_Store
+.vagrant
+/luks2crypt
+/cryptservermock
+tmp
+*.tar.gz
+*-cloudimg-console.log
+bin/
+artifacts/
+dist/
